@@ -1,120 +1,38 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Mehrdad Norouzi | Telemetry // Detection Engineering // Threat Hunting</title>
-  <meta
-    name="description"
-    content="Mehrdad Norouzi - Linux Telemetry, Detection Engineering, Threat Hunting"
-  />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Inter:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet"
-  />
-
-  <link rel="stylesheet" href="style.css" />
-<style>body{background:#080b14;color:#e9eaff}.hero-panel,.contact-panel{border-color:#4338a0!important}.hero-name{color:#e9eaff!important}.eyebrow,.terminal-text,.meta-key{color:#9ba8ff!important}.btn-primary{background:linear-gradient(120deg,#244dd8,#7047dc)!important;color:white!important}.bg-glow-1{background:#2c45cc!important}.bg-glow-2{background:#713ed2!important}.social-chip{border-color:#4b55a5!important}</style>
-</head>
-<body>
-  <div class="bg-grid"></div>
-  <div class="bg-glow bg-glow-1"></div>
-  <div class="bg-glow bg-glow-2"></div>
-  <div class="noise"></div>
-
-  <!-- top moving border -->
-  <div class="border-marquee border-top">
-    <div class="marquee-track">
-      <span>IDENTIFY ➜ PROTECT ➜ DETECT ➜ RESPOND ➜ RECOVER • IDENTIFY ➜ PROTECT ➜ DETECT ➜ RESPOND ➜ RECOVER • IDENTIFY ➜ PROTECT ➜ DETECT ➜ RESPOND ➜ RECOVER •</span>
-      <span>IDENTIFY ➜ PROTECT ➜ DETECT ➜ RESPOND ➜ RECOVER • IDENTIFY ➜ PROTECT ➜ DETECT ➜ RESPOND ➜ RECOVER • IDENTIFY ➜ PROTECT ➜ DETECT ➜ RESPOND ➜ RECOVER •</span>
-    </div>
-  </div>
-
-  <!-- bottom moving border -->
-  <div class="border-marquee border-bottom">
-    <div class="marquee-track reverse">
-      <span>IDENTIFY ➜ PROTECT ➜ DETECT ➜ RESPOND ➜ RECOVER • IDENTIFY ➜ PROTECT ➜ DETECT ➜ RESPOND ➜ RECOVER • IDENTIFY ➜ PROTECT ➜ DETECT ➜ RESPOND ➜ RECOVER •</span>
-      <span>IDENTIFY ➜ PROTECT ➜ DETECT ➜ RESPOND ➜ RECOVER • IDENTIFY ➜ PROTECT ➜ DETECT ➜ RESPOND ➜ RECOVER • IDENTIFY ➜ PROTECT ➜ DETECT ➜ RESPOND ➜ RECOVER •</span>
-    </div>
-  </div>
-
-  <main class="shell">
-    <section class="hero-panel">
-      <div class="hero-topbar">
-        <div class="terminal-id">
-          <span class="terminal-symbol">//</span>
-          <span class="terminal-text">root@tty1:~$</span>
-          <span class="cursor"></span>
-        </div>
-
-        <div class="status-badge">[ ACTIVE ]</div>
-      </div>
-
-      <div class="hero-body">
-        <p class="eyebrow">SYSTEMS INTERNALS // SECURITY OPERATIONS</p>
-
-        <h1 class="hero-name">Mehrdad Norouzi</h1>
-
-        <h2 class="hero-title">
-          Telemetry // Detection Engineering // Threat Hunting
-        </h2>
-
-        <p class="hero-summary">
-          Researching Windows and Linux internals, telemetry pipelines, detection engineering, DFIR and threat hunting through reproducible defensive labs.
-        </p>
-
-        <div class="hero-actions">
-          <a href="https://github.com/ThisMehrdad/ThisMehrdad.github.io/tree/main/portfolio" class="btn btn-primary">Research Portfolio</a>
-          <a href="#contact" class="btn btn-ghost">Contact</a>
-        </div>
-      </div>
-
-      <div class="hero-divider"></div>
-
-      <section class="meta-grid" aria-label="Profile metadata">
-        <article class="meta-card">
-          <span class="meta-key">FOCUS</span>
-          <span class="meta-val">Windows &amp; Linux Internals</span>
-        </article>
-
-        <article class="meta-card">
-          <span class="meta-key">DOMAIN</span>
-          <span class="meta-val">SOC / Detection</span>
-        </article>
-
-        <article class="meta-card">
-          <span class="meta-key">INTEREST</span>
-          <span class="meta-val">Threat Hunting &amp; DFIR</span>
-        </article>
-      </section>
-    </section>
-
-    <section class="contact-panel" id="contact">
-      <div class="contact-head">
-        <span class="contact-command">$ contact --available</span>
-        <h3 class="contact-title">Professional Contact</h3>
-      </div>
-
-      <p class="contact-text">
-        Minimal by design. Public contact stays simple for recruiters, peers and
-        technical communities, while social endpoints can be enabled later.
-      </p>
-
-      <div class="contact-row">
-        <span class="mail-link">Contact via GitHub profile</span>
-      </div>
-
-      <div class="social-row">
-        <a href="https://github.com/ThisMehrdad" class="social-chip">GitHub</a>
-        <a href="#" class="social-chip disabled" aria-disabled="true">LinkedIn</a>
-        <a href="#" class="social-chip disabled" aria-disabled="true">Telegram</a>
-        <a href="#" class="social-chip disabled" aria-disabled="true">X / Twitter</a>
-      </div>
-    </section>
-  </main>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cobalt Trace — Security Research</title><meta name="description" content="Independent security research portfolio: systems internals, telemetry, detection engineering and threat hunting.">
+<meta name="theme-color" content="#090b13"><link rel="stylesheet" href="style.css">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="shell header-inner">
+<a class="brand" href="./" aria-label="Cobalt Trace home"><svg width="35" height="35" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="11" fill="#12172d" stroke="#5257a6"/><path d="M7 25h8l5-12 5 15 3-7h5" stroke="#a9b5ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>cobalt<span class="brand-accent">trace</span><small>RESEARCH / LABS</small></span></a>
+<nav aria-label="Main navigation"><a href="#research">Research</a><a href="#domains">Domains</a><a href="#method">Method</a></nav>
+<a class="header-link" href="https://github.com/ThisMehrdad/ThisMehrdad.github.io/tree/main/portfolio">Source <span aria-hidden="true">↗</span></a></div></header>
+<main id="main" class="shell">
+<section class="hero"><div class="hero-content"><p class="eyebrow"><span class="dot"></span> INDEPENDENT SECURITY RESEARCH</p>
+<h1>Trace the signal.<br><span>Understand the system.</span></h1>
+<p class="intro">An investigation-led portfolio at the intersection of operating systems, telemetry, threat hunting and detection engineering.</p>
+<div class="actions"><a class="primary" href="#research">Explore the research <span aria-hidden="true">↓</span></a><a class="secondary" href="https://github.com/ThisMehrdad/ThisMehrdad.github.io/tree/main/portfolio">Browse code ↗</a></div>
+<p class="micro">ORIGINAL LABS &nbsp; / &nbsp; PUBLIC OR SYNTHETIC DATA &nbsp; / &nbsp; DOCUMENTED LIMITATIONS</p></div>
+<div class="hero-graphic" aria-hidden="true">
+<svg viewBox="0 0 460 340" role="presentation"><defs><linearGradient id="line" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#5575ff"/><stop offset="1" stop-color="#a677fa"/></linearGradient><radialGradient id="glow"><stop stop-color="#5267ff" stop-opacity=".24"/><stop offset="1" stop-color="#5267ff" stop-opacity="0"/></radialGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#757ba8" stroke-opacity=".1"/></pattern></defs>
+<rect width="460" height="340" rx="18" fill="#0c1020"/><rect width="460" height="340" fill="url(#grid)" rx="18"/><ellipse cx="225" cy="170" rx="210" ry="155" fill="url(#glow)"/>
+<g fill="none" stroke="#4b527a" stroke-width="1"><circle cx="230" cy="170" r="118"/><circle cx="230" cy="170" r="86" stroke-dasharray="3 7"/><path d="M230 34V306M82 170H378" stroke-dasharray="2 7"/></g>
+<g fill="none" stroke="url(#line)" stroke-width="1.8"><path d="M45 95h71l45 44h69l43-43h143M45 245h66l50-47h69l49 47h137"/><path d="M45 170h112l18-18h22l22 36 23-45 18 27h156" stroke-width="2.5"/><path d="M230 52l102 59v118l-102 59-102-59V111z" opacity=".65"/></g>
+<g fill="#b9c5ff"><circle cx="116" cy="95" r="4"/><circle cx="161" cy="139" r="4"/><circle cx="273" cy="96" r="4"/><circle cx="111" cy="245" r="4"/><circle cx="279" cy="245" r="4"/></g>
+<circle cx="230" cy="170" r="38" fill="#111a35" stroke="url(#line)" stroke-width="2"/><path d="M205 170h14l8-16 9 31 8-15h11" fill="none" stroke="#c6ceff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="monospace" font-size="10" letter-spacing="1.2" fill="#a2afdc"><text x="19" y="28">01 / SIGNAL MODEL</text><text x="19" y="319">EVENT → CONTEXT → EVIDENCE</text><text x="441" y="28" text-anchor="end">CT / LAB</text></g></svg>
+<div class="graphic-caption"><span>FIG. 01 — SIGNAL CORRELATION</span><span>CONCEPTUAL MODEL</span></div></div></section>
+<section class="section" id="research"><div class="section-heading"><div><p class="eyebrow">01 / RESEARCH LOG</p><h2>Selected research</h2></div><a class="text-link" href="https://github.com/ThisMehrdad/ThisMehrdad.github.io/tree/main/portfolio">All artifacts ↗</a></div>
+<article class="feature"><div class="feature-visual" aria-hidden="true"><span>OS / 001</span><div class="layer kernel">KERNEL SPACE <small>RING 0</small></div><div class="boundary"><span>↓ SYSCALL BOUNDARY ↑</span></div><div class="layer user">USER SPACE <small>RING 3</small></div><p>UID ≠ CPU PRIVILEGE LEVEL</p></div><div class="feature-body"><div class="tags"><span>LINUX INTERNALS</span><span>C</span><span>LAB</span></div><h3>Linux user space and the system-call boundary</h3><p>Explore how library calls differ from kernel-facing operations, why UID is not a CPU privilege level, and the implications for defensive telemetry.</p><p class="validation"><span class="validation-dot"></span> Example compiled and executed; syscall tracing pending.</p><a class="text-link" href="https://github.com/ThisMehrdad/ThisMehrdad.github.io/tree/main/portfolio/linux-internals/syscall-boundary">Read article &amp; source ↗</a></div></article></section>
+<section class="section" id="domains"><div class="section-heading"><div><p class="eyebrow">02 / KNOWLEDGE MAP</p><h2>Research domains</h2></div><p class="muted">Nine tracks · evidence-driven progression</p></div><div class="domain-grid"><a class="domain" href="https://github.com/ThisMehrdad/ThisMehrdad.github.io/tree/main/portfolio/windows-internals" data-search="Windows & Active Directory NT internals, identity, Kerberos and endpoint telemetry."><span class="domain-number">01</span><div><h3>Windows & Active Directory</h3><p>NT internals, identity, Kerberos and endpoint telemetry.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="domain" href="https://github.com/ThisMehrdad/ThisMehrdad.github.io/tree/main/portfolio/linux-internals" data-search="Linux Internals Kernel interfaces, processes, eBPF and security boundaries."><span class="domain-number">02</span><div><h3>Linux Internals</h3><p>Kernel interfaces, processes, eBPF and security boundaries.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="domain" href="https://github.com/ThisMehrdad/ThisMehrdad.github.io/tree/main/portfolio/splunk-detection-engineering" data-search="Detection Engineering Splunk, SPL, CIM and detection validation."><span class="domain-number">03</span><div><h3>Detection Engineering</h3><p>Splunk, SPL, CIM and detection validation.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="domain" href="https://github.com/ThisMehrdad/ThisMehrdad.github.io/tree/main/portfolio/network-security" data-search="Network Security Protocol analysis, packet captures and network telemetry."><span class="domain-number">04</span><div><h3>Network Security</h3><p>Protocol analysis, packet captures and network telemetry.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="domain" href="https://github.com/ThisMehrdad/ThisMehrdad.github.io/tree/main/portfolio/web-security" data-search="Web Security HTTP, application behavior, APIs and WAF evidence."><span class="domain-number">05</span><div><h3>Web Security</h3><p>HTTP, application behavior, APIs and WAF evidence.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="domain" href="https://github.com/ThisMehrdad/ThisMehrdad.github.io/tree/main/portfolio/threat-hunting" data-search="Threat Hunting Hypotheses, behavioral analytics and investigation methods."><span class="domain-number">06</span><div><h3>Threat Hunting</h3><p>Hypotheses, behavioral analytics and investigation methods.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="domain" href="https://github.com/ThisMehrdad/ThisMehrdad.github.io/tree/main/portfolio/dfir" data-search="DFIR Incident timelines, evidence correlation and response."><span class="domain-number">07</span><div><h3>DFIR</h3><p>Incident timelines, evidence correlation and response.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="domain" href="https://github.com/ThisMehrdad/ThisMehrdad.github.io/tree/main/portfolio/purple-team" data-search="Purple Team Controlled labs and defensive coverage testing."><span class="domain-number">08</span><div><h3>Purple Team</h3><p>Controlled labs and defensive coverage testing.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="domain" href="https://github.com/ThisMehrdad/ThisMehrdad.github.io/tree/main/portfolio/scripting" data-search="Automation Scripts, test fixtures and reproducible tooling."><span class="domain-number">09</span><div><h3>Automation</h3><p>Scripts, test fixtures and reproducible tooling.</p></div><span class="arrow" aria-hidden="true">↗</span></a></div></section>
+<section class="section method" id="method"><div><p class="eyebrow">03 / RESEARCH STANDARD</p><h2>Evidence before claims.</h2><p class="muted">A research note is only useful when another analyst can reproduce the reasoning.</p><a class="text-link" href="https://github.com/ThisMehrdad/ThisMehrdad.github.io/blob/main/portfolio/ARTIFACT-STANDARD.md">Read the artifact standard ↗</a></div><div class="steps"><div><b>01</b><span>Define the question and scope.</span></div><div><b>02</b><span>Explain the underlying mechanism.</span></div><div><b>03</b><span>Reproduce with public or synthetic evidence.</span></div><div><b>04</b><span>Record observed results and limitations.</span></div></div></section>
+</main><footer class="shell footer"><span>COBALT TRACE / SECURITY RESEARCH</span><span>Independent portfolio · no employer telemetry</span><a href="https://github.com/ThisMehrdad/ThisMehrdad.github.io/tree/main/portfolio">GitHub ↗</a></footer></body></html>
