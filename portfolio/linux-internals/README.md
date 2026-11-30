@@ -1,5 +1,5 @@
-# linux internals
+# Linux internals
 
-Status: planned. Articles and original reproducible labs will be added after documented study and validation.
+## Research artifacts
 
-Artifact structure: article, source code/query, synthetic fixtures, reproduction instructions, expected/observed results, limitations, references.
+- [Linux user space and the system-call boundary](syscall-boundary/README.md) — C demo compiled and executed in isolated x86-64 Linux by assistant; syscall tracing pending.
